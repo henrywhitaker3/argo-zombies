@@ -1,4 +1,4 @@
-FROM golang:1.27.4-alpine as certs
+FROM golang:1.27.5-alpine as certs
 
 RUN apk --no-cache add ca-certificates
 
